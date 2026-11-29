@@ -5,21 +5,21 @@
 class Tc < Formula
   desc "Techulus Cloud CLI"
   homepage "https://github.com/techulus/cloud"
-  version "0.63.0"
+  version "0.64.0"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/techulus/cloud/releases/download/v0.63.0/tc_0.63.0_darwin_amd64.tar.gz"
-      sha256 "2193b6e503c7374e9ad46fd4a1c11135b3a48b32a968e48a12baea1405603ba2"
+      url "https://github.com/techulus/cloud/releases/download/v0.64.0/tc_0.64.0_darwin_amd64.tar.gz"
+      sha256 "ce6be9ae064d3d6433ed6ded242b685734ce9bcd70f25a43525c69de0cabd6ab"
 
       define_method(:install) do
         bin.install "tc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/techulus/cloud/releases/download/v0.63.0/tc_0.63.0_darwin_arm64.tar.gz"
-      sha256 "26f4ca8fa42d3a43ae73aeb63e1e775c2cb503f1eaff9febd6b37faf2aa5f478"
+      url "https://github.com/techulus/cloud/releases/download/v0.64.0/tc_0.64.0_darwin_arm64.tar.gz"
+      sha256 "b382d647c1ba832950d6d9ca607f3ff34cf964eea0ee63a2603f5bc0fe9c6a1b"
 
       define_method(:install) do
         bin.install "tc"
@@ -29,16 +29,16 @@ class Tc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/techulus/cloud/releases/download/v0.63.0/tc_0.63.0_linux_amd64.tar.gz"
-      sha256 "026ca93d93719125164567b0e2e1241fbb78772e432930b6f2bea613720af381"
+      url "https://github.com/techulus/cloud/releases/download/v0.64.0/tc_0.64.0_linux_amd64.tar.gz"
+      sha256 "cf98a49539f5fca3372038d3d50a261dcc7899bc4c07900514bb43dcd98d6145"
 
       define_method(:install) do
         bin.install "tc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/techulus/cloud/releases/download/v0.63.0/tc_0.63.0_linux_arm64.tar.gz"
-      sha256 "1afda079ec0455875770c1212dfdec284fa95aeae6c49efb7c13e683137ba292"
+      url "https://github.com/techulus/cloud/releases/download/v0.64.0/tc_0.64.0_linux_arm64.tar.gz"
+      sha256 "a2bf9f67c5e7a93ed278b50e02cbf76f7581078ad63c695e07b90706f739c2be"
 
       define_method(:install) do
         bin.install "tc"
